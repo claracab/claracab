@@ -36,3 +36,7 @@ El código de los proyectos de DQI está en repositorios privados del equipo.
 - **Licenciatura en Matemáticas**, UNNE, FaCENA. Tesis defendida en 2026, título en trámite
 - **Diplomatura en Ciencia de Datos**, UNNE, 2024
 - **Academia IA & Data**, Instituto Provincial de Estadística y Ciencia de Datos de Corrientes, desde 2025
+
+## Presentaciones
+
+- **Workshop sobre IA (WIA), FaCENA-UNNE**, diciembre de 2026. Exposición oral sobre filtro de Kalman y Online EM para actualizar los pesos de un modelo multifactor

@@ -36,3 +36,7 @@ The code for the DQI projects lives in the team's private repositories.
 - **Licenciatura (5-year degree) in Mathematics**, UNNE, FaCENA. Thesis defended in 2026, diploma in process
 - **Diploma in Data Science**, UNNE, 2024
 - **AI & Data Academy**, Provincial Institute of Statistics and Data Science of Corrientes, since 2025
+
+## Talks
+
+- **Workshop on AI (WIA), FaCENA-UNNE**, December 2026. Oral presentation on using the Kalman filter and Online EM to update the weights of a multi-factor model
